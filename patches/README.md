@@ -1,6 +1,6 @@
 # LineageOS 24.0 (Android 17) for the Galaxy Tab S7 FE LTE (SM-T735) — platform patches (`device/samsung/gts7xllite/patches`)
 
-Unofficial, alpha-quality port for the **LTE model SM-T735** (`gts7xllite`, Snapdragon 750G),
+Unofficial, beta-quality port for the **LTE model SM-T735** (`gts7xllite`, Snapdragon 750G),
 4.19 kernel, vendor blobs from stock **T735XXS9DYF1** (Android 14, One UI 6). Tested on one device.
 
 > **Vibe-coded.** Most of the bring-up was done with heavy help from an AI coding assistant

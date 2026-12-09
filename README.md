@@ -2,7 +2,8 @@
 
 Branch `lineage-24.0` brings this tree up on LineageOS 24.0 for the **LTE model SM-T735**
 (`gts7xllite`, Snapdragon 750G / SM7225), with vendor blobs from stock firmware
-**T735XXS9DYF1** (Android 14, One UI 6). It is an unofficial, alpha-quality port tested on one device.
+**T735XXS9DYF1** (Android 14, One UI 6). It is an unofficial, beta-quality port tested on one device
+(Bluetooth A2DP + HID, OTA updates, and hardware video working).
 
 > **Vibe-coded.** Most of the bring-up was done with heavy help from an AI coding assistant
 > (Claude Code): it read logs, proposed fixes and wrote most of the patches. Every change is a
