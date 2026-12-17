@@ -1,14 +1,14 @@
 [
   {
-    "datetime": 1796792012,
+    "datetime": 1797520855,
     "files": [
       {
-        "filename": "lineage-24.0-20261209-UNOFFICIAL-gts7xllite.zip",
+        "filename": "lineage-24.0-20261217-UNOFFICIAL-gts7xllite.zip",
         "os_patch_level": "2026-12-01",
         "os_sdk_level": 37,
-        "sha256": "ada15fdf02637f14f689f2f2f84385451e76b77b9e6dad111d747bb4ce0ff77f",
-        "size": 1655850789,
-        "url": "https://github.com/lelelol/android_device_samsung_gts7xllite/releases/download/lineage-24.0-20261209/lineage-24.0-20261209-UNOFFICIAL-gts7xllite.zip"
+        "sha256": "dbc5b25f55b3c29ed372671c7c95e7f63a135eca17f1a0cede02a3a83e06bb53",
+        "size": 1656083352,
+        "url": "https://github.com/lelelol/android_device_samsung_gts7xllite/releases/download/lineage-24.0-20261217/lineage-24.0-20261217-UNOFFICIAL-gts7xllite.zip"
       }
     ],
     "type": "UNOFFICIAL",
