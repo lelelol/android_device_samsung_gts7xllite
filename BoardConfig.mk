@@ -3,12 +3,6 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-# Partitions
-BOARD_BOOTIMAGE_PARTITION_SIZE := 71303168
-BOARD_CACHEIMAGE_PARTITION_SIZE := 629145600
-BOARD_DTBOIMG_PARTITION_SIZE := 10485760
-BOARD_SUPER_PARTITION_SIZE := 10171187200
-
 # Inherit from sm7225-commmon
 include device/samsung/sm7225-common/BoardConfigCommon.mk
 

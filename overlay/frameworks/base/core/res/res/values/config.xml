@@ -723,4 +723,11 @@
 
     <!-- Book cover hall sensor (reported as SW_LID by the kernel): closing it turns the screen off -->
     <bool name="config_lidControlsSleep">true</bool>
+
+    <!-- SM-T735 has no display cutout, no fingerprint sensor, 1 SIM slot, and a 60 Hz LCD -->
+    <string translatable="false" name="config_mainBuiltInDisplayCutout"></string>
+    <bool name="config_is_powerbutton_fps" translatable="false">false</bool>
+    <bool name="config_is_sidefps">false</bool>
+    <integer name="config_num_physical_slots">1</integer>
+    <integer name="config_defaultPeakRefreshRate">60</integer>
 </resources>

@@ -9,6 +9,7 @@ bluetooth.device.default_name=Galaxy Tab S7 FE
 keyguard.no_require_sim=true
 ro.carrier=unknown
 ro.vendor.sec.radio.def_network=9
+ro.telephony.default_network=9
 ro.radio.noril=no
 ro.telephony.default_cdma_sub=0
 persist.vendor.cne.feature=0
@@ -79,6 +80,14 @@ vendor.display.enable_async_powermode=0
 persist.sys.sf.hs_mode=0
 ro.hardware.chipname=SM7225
 ro.sf.lcd_density=340
+ro.surface_flinger.has_HDR_display=true
+ro.surface_flinger.has_wide_color_display=true
+ro.surface_flinger.use_color_management=true
+ro.surface_flinger.wcg_composition_dataspace=143261696
+ro.surface_flinger.protected_contents=true
+ro.surface_flinger.max_frame_buffer_acquired_buffers=3
+ro.surface_flinger.force_hwc_copy_for_virtual_displays=true
+ro.surface_flinger.max_virtual_display_dimension=4096
 
 # Audio
 aaudio.mmap_policy=1

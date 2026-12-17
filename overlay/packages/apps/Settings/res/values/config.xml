@@ -20,6 +20,6 @@
 <!-- These resources are around just to allow their values to be customized
      for different hardware and product builds. -->
 <resources>
-    <!-- The radius of the enrollment progress bar, in dp -->
-    <integer name="config_udfpsEnrollProgressBar" translatable="false">75</integer>
+    <!-- SM-T735 has a fixed 60 Hz LCD panel -->
+    <bool name="config_show_smooth_display">false</bool>
 </resources>

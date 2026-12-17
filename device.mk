@@ -5,6 +5,10 @@
 
 TARGET_IS_TABLET := true
 
+# Overlay (must precede sm7225-common so device resources win in Soong)
+DEVICE_PACKAGE_OVERLAYS += \
+    $(LOCAL_PATH)/overlay
+
 # Inherit from sm7225-common
 $(call inherit-product, device/samsung/sm7225-common/common.mk)
 
@@ -36,10 +40,6 @@ WITH_GMS_COMMS_SUITE := false
 # Init files
 PRODUCT_PACKAGES += \
     init.gts7xllite.rc
-
-# Overlay
-DEVICE_PACKAGE_OVERLAYS += \
-    $(LOCAL_PATH)/overlay
 
 PRODUCT_PACKAGES += \
     WifiResDevice
